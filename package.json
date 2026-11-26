@@ -1,0 +1,10 @@
+{
+  "name": "warmindo-bekawan",
+  "private": true,
+  "scripts": {
+    "setup": "npm install && npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently -n API,WEB -c yellow,cyan \"npm --prefix server start\" \"npm --prefix client run dev\"",
+    "seed": "npm --prefix server run seed"
+  },
+  "devDependencies": { "concurrently": "^9.0.0" }
+}
